@@ -3,7 +3,7 @@ Automatically generates professional PowerPoint presentations from online source
 
 ## 📘 Included Files
 
-PowerPoint Creator.py – Main program that scrapes content, generates summaries, and builds slides.
+Powerpoint creator.py – Main program that scrapes content, generates summaries, and builds slides.
 
 Setting the OpenAI API Key:
 
